@@ -17,5 +17,22 @@ Result
 
 3
 
+<img width="847" alt="Screenshot 2025-01-28 at 15 10 12" src="https://github.com/user-attachments/assets/2fe5a077-45f1-4127-9984-022465c76e43" />
+
+Result
+
+<img width="468" alt="Screenshot 2025-01-28 at 15 13 07" src="https://github.com/user-attachments/assets/3dbf196f-d1d9-4aed-9c73-9396fcd3fc58" />
+
+4
+
+<img width="773" alt="Screenshot 2025-01-28 at 15 15 25" src="https://github.com/user-attachments/assets/c7ba29ef-9432-4de1-9169-9f2f2888006e" />
+
+Result
+
+<img width="338" alt="Screenshot 2025-01-28 at 15 15 32" src="https://github.com/user-attachments/assets/eb8fbc51-96d3-424b-bd66-faf1793fa9f2" />
+
+
+
+
 
 
