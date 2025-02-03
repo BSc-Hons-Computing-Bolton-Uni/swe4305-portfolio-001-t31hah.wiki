@@ -90,9 +90,11 @@ Write a program that will calculate how much interest will be paid on money inve
 account. The fixed interest rate is 1%. The user should enter the deposit amount and the program
 should display how much money the user will have after the interest is paid at the end of the year.
 
-
+<img width="1297" alt="Screenshot 2025-02-03 at 11 50 55" src="https://github.com/user-attachments/assets/dee65471-705f-40ee-a690-235b7d46d0a5" />
 
 Result
+
+<img width="783" alt="Screenshot 2025-02-03 at 11 52 36" src="https://github.com/user-attachments/assets/af2e8bac-6d45-44de-ac63-d31fb98ed132" />
 
 
 
