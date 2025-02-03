@@ -82,7 +82,9 @@ Write a program that will convert the number of feet entered to miles. Note: the
 
 Result
 
+<img width="308" alt="Screenshot 2025-02-03 at 10 31 34" src="https://github.com/user-attachments/assets/aa8ac279-c779-4ab4-8f84-f2148aae6e81" />
 
+9
 
 
 
