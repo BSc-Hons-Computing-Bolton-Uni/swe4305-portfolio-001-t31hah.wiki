@@ -1,5 +1,8 @@
 1 
 
+Within the Main.java file, add a line of code within the main method that will output the text "Hello
+World!" to the screen. Compile and execute the program to check that it works as required.
+
 <img width="616" alt="Screenshot 2025-01-28 at 15 09 30" src="https://github.com/user-attachments/assets/ce3ca40d-4a1c-4f8e-8da4-347f528f427e" />
 
 Result
@@ -8,14 +11,20 @@ Result
 
 2
 
-<img width="946" alt="Screenshot 2025-01-28 at 15 09 54" src="https://github.com/user-attachments/assets/c1ae974b-bed5-4afe-985e-f46790f1b9fd" />
+Now amend Main.java to enable the program to enter a user's name and store in a variable.
+Change the output of "Hello World!" so that the program outputs a personal greeting to the name
+entered (for example "Hello Simon!").
 
+<img width="946" alt="Screenshot 2025-01-28 at 15 09 54" src="https://github.com/user-attachments/assets/c1ae974b-bed5-4afe-985e-f46790f1b9fd" />
 
 Result
 
 <img width="682" alt="Screenshot 2025-01-28 at 15 10 02" src="https://github.com/user-attachments/assets/5e5eb827-9c99-4119-8a21-711838036bad" />
 
 3
+
+Design a program that asks the user to enter values for the length and height of a rectangle and
+then outputs the perimeter and area of the rectangle to the screen.
 
 <img width="847" alt="Screenshot 2025-01-28 at 15 10 12" src="https://github.com/user-attachments/assets/2fe5a077-45f1-4127-9984-022465c76e43" />
 
@@ -25,14 +34,19 @@ Result
 
 4
 
+Write a program that calculates and displays the average of two numbers entered. Check this
+program works for whole and decimal values.
+
 <img width="773" alt="Screenshot 2025-01-28 at 15 15 25" src="https://github.com/user-attachments/assets/c7ba29ef-9432-4de1-9169-9f2f2888006e" />
 
 Result
 
 <img width="338" alt="Screenshot 2025-01-28 at 15 15 32" src="https://github.com/user-attachments/assets/eb8fbc51-96d3-424b-bd66-faf1793fa9f2" />
 
-
 5
+
+Write a program that allows the user to enter two integer values. The program should then output
+the original order they were entered, then output the values in reverse order (swapped).
 
 <img width="562" alt="Screenshot 2025-02-03 at 09 07 37" src="https://github.com/user-attachments/assets/8effc486-c83f-4f1e-89dc-3b7d90204e06" />
 
