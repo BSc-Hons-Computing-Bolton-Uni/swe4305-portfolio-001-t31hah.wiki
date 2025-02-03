@@ -86,6 +86,13 @@ Result
 
 9
 
+Write a program that will calculate how much interest will be paid on money invested in a savings
+account. The fixed interest rate is 1%. The user should enter the deposit amount and the program
+should display how much money the user will have after the interest is paid at the end of the year.
+
+
+
+Result
 
 
 
