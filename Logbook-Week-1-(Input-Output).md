@@ -56,13 +56,22 @@ Result
 
 6
 
-<img width="960" alt="Screenshot 2025-02-03 at 09 11 41" src="https://github.com/user-attachments/assets/12e2425c-c927-42e9-b5c6-a06136e34b31" />
+Design a program that allows a user to type in their age. The program should then work out which
+year they were born and output this to the screen.
+
+<img width="716" alt="Screenshot 2025-02-03 at 10 21 54" src="https://github.com/user-attachments/assets/843025e7-e8b5-45c9-90f5-17d4b7e74e6a" />
 
 Result
 
 7
 
+Now modify your solution to question 6, and instead ask the user to type in their date of birth. The
+program should then calculate how many days old they are (from today's date). Consider how you
+will store the components of the users date of birth (DOB) - which consists of day, month and year.
+
 <img width="1041" alt="Screenshot 2025-02-03 at 09 14 36" src="https://github.com/user-attachments/assets/289370a2-7f42-4cb8-9477-44b38b487ccf" />
+
+Result
 
 
 
