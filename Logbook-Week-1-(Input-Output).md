@@ -73,6 +73,17 @@ will store the components of the users date of birth (DOB) - which consists of d
 
 Result
 
+8
+
+Write a program that will convert the number of feet entered to miles. Note: there are 5280 feet to
+1 mile.
+
+<img width="793" alt="Screenshot 2025-02-03 at 10 30 51" src="https://github.com/user-attachments/assets/3194cb00-71c6-42ef-9488-0fece6b630d8" />
+
+Result
+
+
+
 
 
 
