@@ -69,6 +69,10 @@ Result
 7. Write a new program that asks the user to enter an exam mark (0-100). Write conditional
 statements to print out the grade they would achieve from this mark.
 
+<img width="805" alt="Q7" src="https://github.com/user-attachments/assets/85276a6f-47aa-4145-8e16-a36942ae5c47" />
 
+Result
+
+<img width="362" alt="Q7 A" src="https://github.com/user-attachments/assets/530bbee0-c314-4c5d-941a-7a9d5e44d76b" />
 
 8. Write a program that will print only even numbers from a loop that repeats 10 times.
