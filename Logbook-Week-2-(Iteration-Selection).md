@@ -76,3 +76,9 @@ Result
 <img width="362" alt="Q7 A" src="https://github.com/user-attachments/assets/530bbee0-c314-4c5d-941a-7a9d5e44d76b" />
 
 8. Write a program that will print only even numbers from a loop that repeats 10 times.
+
+<img width="741" alt="Task 8" src="https://github.com/user-attachments/assets/21b1812f-eeb7-4005-9ed1-01542f6fb095" />
+
+Result
+
+<img width="307" alt="Task 8 a" src="https://github.com/user-attachments/assets/e7ff1006-dc3a-492b-94f8-f532dbfa2769" />
