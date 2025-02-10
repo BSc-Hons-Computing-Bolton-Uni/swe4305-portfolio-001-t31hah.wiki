@@ -1,5 +1,10 @@
 1. Extend exercise 6 from Week 1 to output a message if the user is 18 or older.
 
+<img width="697" alt="Screenshot 2025-02-10 at 09 44 23" src="https://github.com/user-attachments/assets/84fad552-ad18-46b0-9521-f0ff1cb4c30a" />
+
+Result
+
+<img width="297" alt="Screenshot 2025-02-10 at 09 45 39" src="https://github.com/user-attachments/assets/1e6be876-64e3-46a8-9bd2-47206b511152" />
 
 
 2. Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that
