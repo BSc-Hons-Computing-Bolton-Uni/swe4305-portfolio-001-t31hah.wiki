@@ -49,6 +49,11 @@ Result
 For example, the user would input 5 to then see the five-times-table or could then enter 9 for the
 nine-times-table.
 
+<img width="714" alt="Q5" src="https://github.com/user-attachments/assets/a7297d7d-41bf-4f4d-8339-1a3ca41e2d82" />
+
+Result
+
+<img width="415" alt="Q5 A" src="https://github.com/user-attachments/assets/63ccadef-397b-4682-848b-c255ccddc0d9" />
 
 
 6. Extend the previous program to include a 'do while' loop that asks the user if they want to restart
