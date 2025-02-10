@@ -10,7 +10,11 @@ Result
 2. Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that
 to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail).
 
+<img width="737" alt="Q2" src="https://github.com/user-attachments/assets/9f9a3046-8eee-4484-a7d6-08878e1a6b6b" />
 
+Result
+
+<img width="421" alt="Q2 A" src="https://github.com/user-attachments/assets/8171bfcf-7d52-4449-b9c9-4fae3ac4cf25" />
 
 3. Output the digits between the range of 0 to 9 using a loop.
 
