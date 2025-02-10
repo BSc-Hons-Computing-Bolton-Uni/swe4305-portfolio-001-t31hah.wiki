@@ -60,7 +60,11 @@ Result
 the program (to see a different times table). If the user does not wish to continue, then the
 program should display an appropriate 'goodbye' message.
 
+<img width="826" alt="Q6" src="https://github.com/user-attachments/assets/74d3d15e-f411-4b8c-88fc-37a50846c6eb" />
 
+Result
+
+<img width="463" alt="Q6 A" src="https://github.com/user-attachments/assets/f0b4e221-6af0-4613-9b2e-b7c38037a19f" />
 
 7. Write a new program that asks the user to enter an exam mark (0-100). Write conditional
 statements to print out the grade they would achieve from this mark.
