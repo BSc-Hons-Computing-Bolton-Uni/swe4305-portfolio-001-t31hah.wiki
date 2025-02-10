@@ -39,7 +39,11 @@ output on screen should resemble the following:
 11 x 7 = 77
 12 x 7 = 84
 
+<img width="489" alt="Q4" src="https://github.com/user-attachments/assets/fb88691f-e8c4-4f21-937f-1a4e328542de" />
 
+Result 
+
+<img width="1058" alt="Q4 A" src="https://github.com/user-attachments/assets/fcca0f33-2d46-468a-ae9d-2af4efe0d146" />
 
 5. Now extend the previous program to ask the user to choose which number they would like to see.
 For example, the user would input 5 to then see the five-times-table or could then enter 9 for the
