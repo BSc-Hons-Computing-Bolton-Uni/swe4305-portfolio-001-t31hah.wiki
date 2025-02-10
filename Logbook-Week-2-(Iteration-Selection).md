@@ -18,7 +18,11 @@ Result
 
 3. Output the digits between the range of 0 to 9 using a loop.
 
+<img width="764" alt="Q3" src="https://github.com/user-attachments/assets/bfea8d51-e8b1-4dfa-bf4a-c44e260fcc05" />
 
+Result
+
+<img width="307" alt="Q3 A" src="https://github.com/user-attachments/assets/e265021f-0373-412e-8d75-dd8651b29208" />
 
 4. Write a program that uses a loop to efficiently print the "seven times multiplication table". The
 output on screen should resemble the following:
