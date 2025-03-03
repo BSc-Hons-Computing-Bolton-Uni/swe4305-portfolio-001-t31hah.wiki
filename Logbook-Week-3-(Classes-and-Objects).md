@@ -45,20 +45,38 @@ Result
 6. Now create a Course class with attributes for the (course) code (of data type String), and name (of
 data type String).
 
+<img width="818" alt="T6 W3" src="https://github.com/user-attachments/assets/1ad32b3d-8caa-4c2a-b836-451d28cb77af" />
+
+Result
+
+<img width="312" alt="T6 W3 A" src="https://github.com/user-attachments/assets/65cd19f3-6f8a-40a2-8df2-2338dde1cd66" />
+
+7. Furthermore, add a constructor that allows the course code and name to be passed in and assigned
+to the corresponding attributes, and also create a print method that prints out the values of the
+course attributes to screen.
+
+<img width="873" alt="T7 W3" src="https://github.com/user-attachments/assets/60dce875-0d8c-44be-a7be-95dbe0b32bdd" />
+
+Result
+
+<img width="532" alt="T7 W3 A" src="https://github.com/user-attachments/assets/d8094378-f1f8-40c2-a893-121748d6bb9f" />
+
+8. Add an additional attribute to your Student class - just like you created an attribute (with a data
+type and a variable identified) - create an object of the class Course.
 
 
 Result
 
 
 
-7. Furthermore, add a constructor that allows the course code and name to be passed in and assigned
-to the corresponding attributes, and also create a print method that prints out the values of the
-course attributes to screen.
-8. Add an additional attribute to your Student class - just like you created an attribute (with a data
-type and a variable identified) - create an object of the class Course.
 9. Now write a method with the name 'enrol' to your Student class. This method should allow an
 object of the class Course to be passed in, and this should subsequently be assigned to the Student
 class attribute of type Course (you created in the previous step).
+
+
+Result
+
+
 10.Now modify the print method of the Student class so that it prints out the details of the course the
 student is enrolled on. Hint: can you call a method through the course attribute?
 11.Test that you can instantiate the Course class (passing in values for the course you are enrolled on:
