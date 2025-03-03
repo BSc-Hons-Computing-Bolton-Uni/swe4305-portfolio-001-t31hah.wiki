@@ -64,10 +64,12 @@ Result
 8. Add an additional attribute to your Student class - just like you created an attribute (with a data
 type and a variable identified) - create an object of the class Course.
 
+<img width="548" alt="T8 W3" src="https://github.com/user-attachments/assets/6e1905e9-7901-40a2-8264-51ad86dcd8a0" />
+<img width="925" alt="T8 W33" src="https://github.com/user-attachments/assets/5bd49eb7-cd6e-4214-a3f1-f0b06442d421" />
 
 Result
 
-
+<img width="579" alt="T8 W3 A" src="https://github.com/user-attachments/assets/9b3f01a7-eacb-456f-9460-1d32b7785308" />
 
 9. Now write a method with the name 'enrol' to your Student class. This method should allow an
 object of the class Course to be passed in, and this should subsequently be assigned to the Student
@@ -79,8 +81,28 @@ Result
 
 10.Now modify the print method of the Student class so that it prints out the details of the course the
 student is enrolled on. Hint: can you call a method through the course attribute?
+
+
+Result
+
+
+
 11.Test that you can instantiate the Course class (passing in values for the course you are enrolled on:
 the course name and code). Then call the 'enrol' method on the student object you created
 previously and pass in the object of course.
+
+
+
+Result
+
+
+
 12.Finally, test that the student object has enrolled on the course by calling the print method on the
 student object. This should display both the student details as well as the course details.
+
+
+
+Result
+
+
+
