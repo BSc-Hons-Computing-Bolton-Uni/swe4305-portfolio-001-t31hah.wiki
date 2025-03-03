@@ -1,4 +1,10 @@
 1. Declare a Student class with attributes for ID (of data type int) and name (of type String).
+
+
+
+Result
+
+
 2. Now define a constructor that will assign values that are passed in for ID and name, to the class
 fields of name and ID.
 3. Define a print method that will output the values for these ID and name attributes.
