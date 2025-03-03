@@ -11,11 +11,11 @@ Result
 class. Then in your Course constructor, add four module objects (with module names and codes) to
 the module ArrayList.
 
-
+<img width="850" alt="T2 W4 " src="https://github.com/user-attachments/assets/0904756e-b4e4-4e22-910b-a258723a6a35" />
 
 Result
 
-
+<img width="648" alt="T2 W4  A" src="https://github.com/user-attachments/assets/8923f6b1-3f56-46eb-8d0c-c7263ef9e467" />
 
 3. Now modify the print method of the Course class to output the details of the four modules that are
 stored in the arraylist.
