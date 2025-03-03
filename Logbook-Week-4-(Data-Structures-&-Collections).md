@@ -1,11 +1,11 @@
 1. Building on Week 3, create a Module class with attributes (module) name, (module) code. The
 module name and code should be passed into the constructor.
 
-
+<img width="780" alt="T1 W4" src="https://github.com/user-attachments/assets/c774f00c-4a31-4e14-996e-206778f777bd" />
 
 Result
 
-
+<img width="1071" alt="T1 W4 A" src="https://github.com/user-attachments/assets/1b32bb47-5b81-4bb0-b6ec-c0fb61279ae2" />
 
 2. In your Course class (from the previous week), add an attribute that is an instance of the ArrayList
 class. Then in your Course constructor, add four module objects (with module names and codes) to
