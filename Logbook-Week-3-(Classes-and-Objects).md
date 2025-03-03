@@ -75,34 +75,50 @@ Result
 object of the class Course to be passed in, and this should subsequently be assigned to the Student
 class attribute of type Course (you created in the previous step).
 
+<img width="940" alt="T9 W3 1" src="https://github.com/user-attachments/assets/0872ca48-596d-4bd5-a783-c5fcc12ef83f" />
+<img width="888" alt="T9 W3 2" src="https://github.com/user-attachments/assets/a75850b1-b2c7-4d64-ac65-2ca22867ee25" />
+<img width="706" alt="T9 W3 3" src="https://github.com/user-attachments/assets/8fe46614-a599-4b41-ab6d-6b761391c300" />
+
 
 Result
 
+<img width="680" alt="T9 W3 A" src="https://github.com/user-attachments/assets/92401825-1011-4dcf-ad2b-f33bfeaa8e7f" />
 
 10.Now modify the print method of the Student class so that it prints out the details of the course the
 student is enrolled on. Hint: can you call a method through the course attribute?
 
+<img width="824" alt="T10 W3 1" src="https://github.com/user-attachments/assets/1baa78e5-87a7-456b-8
+<img width="894" alt="T10 W3 2" src="https://github.com/user-attachments/assets/6749fa9d-03e2-477b-a0c0-42cdb7fcf7c4" />
+d96-1950e0ffd538" />
+<img width="898" alt="T10 W3 3" src="https://github.com/user-attachments/assets/3e12ab3f-bc3b-41a2-8afb-4cce7753b690" />
+<img width="745" alt="T10 W3 4" src="https://github.com/user-attachments/assets/06fcb439-8b49-434d-bf4e-00e7b170b8ec" />
 
 Result
 
-
+<img width="707" alt="T10 W3 A" src="https://github.com/user-attachments/assets/ebb55d3e-ccd3-44d5-a856-7e0ef8e9108a" />
 
 11.Test that you can instantiate the Course class (passing in values for the course you are enrolled on:
 the course name and code). Then call the 'enrol' method on the student object you created
 previously and pass in the object of course.
 
-
+<img width="733" alt="T11 W3 1" src="https://github.com/user-attachments/assets/1f548217-a05c-4d44-bbb
+<img width="908" alt="T11 W3 2" src="https://github.com/user-attachments/assets/b948b377-c78b-4039-8d74-e233875a2f0b" />
+9-e86fd99b8128" />
+<img width="831" alt="T11 W3 3" src="https://github.com/user-attachments/assets/c0f1a2d4-248c-408f-a38c-3
+<img width="741" alt="T11 W3 4" src="https://github.com/user-attachments/assets/8f504e8d-4959-4955-a4ab-30b7d3a983be" />
+08219158f37" />
 
 Result
 
-
+<img width="712" alt="T11 W3 A" src="https://github.com/user-attachments/assets/d8815a71-9073-46de-9e52-43019d88695e" />
 
 12.Finally, test that the student object has enrolled on the course by calling the print method on the
 student object. This should display both the student details as well as the course details.
 
-
+<img width="904" alt="T12" src="https://github.com/user-attachments/assets/312bb12e-ffb3-47c7-93ad-21e7e4053f9f" />
 
 Result
 
+<img width="626" alt="T12 A" src="https://github.com/user-attachments/assets/ca284eba-0851-41b0-a872-2b943fdc564e" />
 
 
