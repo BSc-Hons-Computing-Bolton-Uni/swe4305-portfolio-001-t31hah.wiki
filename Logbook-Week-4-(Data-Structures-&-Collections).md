@@ -74,20 +74,20 @@ Result
 
 9. Now rewrite this to use an enumerate type for Grade.
 
-
+<img width="639" alt="T9 W4" src="https://github.com/user-attachments/assets/d61ab09c-27b4-45d9-a9d7-847d484eec5f" />
 
 Result
 
-
+<img width="740" alt="T9 W4 A" src="https://github.com/user-attachments/assets/c306c083-fc11-4d8f-8f29-b6c7607c9354" />
 
 10.Extension: Write a ModuleMark class to enable marks to be separated from students and modules.
 Create a list of students, and then generate marks randomly for each student's four modules.
 
-
+<img width="785" alt="T10 W4" src="https://github.com/user-attachments/assets/774468f2-efce-4765-ba9d-699c0060d74c" />
 
 Result
 
-
+<img width="773" alt="T10 W4 A" src="https://github.com/user-attachments/assets/4292404c-0e88-4e5b-b280-3bc130698855" />
 
 11.Extension: Furthermore, calculate descriptive statistics such as the minimum mark, the maximum
 mark, and the mean mark and print them to screen. Output the student name and the mark for
