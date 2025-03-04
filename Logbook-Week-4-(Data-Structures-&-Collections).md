@@ -88,13 +88,3 @@ Create a list of students, and then generate marks randomly for each student's f
 Result
 
 <img width="773" alt="T10 W4 A" src="https://github.com/user-attachments/assets/4292404c-0e88-4e5b-b280-3bc130698855" />
-
-11.Extension: Furthermore, calculate descriptive statistics such as the minimum mark, the maximum
-mark, and the mean mark and print them to screen. Output the student name and the mark for
-each of these categories (min, max, mean).
-
-
-
-Result
-
-
