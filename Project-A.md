@@ -262,3 +262,34 @@ class MusicTest {
 
 Running The Application
 https://drive.google.com/file/d/1vyC0g9bUEOsBZH8f4HIH5kBo17CO-JCe/view?usp=share_link
+
+## **Plant UML**
+@startuml
+class Song {
+  - title: String
+  - artist: String
+  - playCount: int
+  + Song(title: String, artist: String, playCount: int)
+  + getTitle(): String
+  + getPlayCount(): int
+  + toString(): String
+}
+
+class MusicStreamApp {
+  - songs: List<Song>
+  - scanner: Scanner
+  - newSong: Song
+  + main(args: String[]): void
+  + run(): void
+  - initialiseSongs(): void
+  + addSong(newSong: Song): void
+  + removeSong(): void
+  + printAllSongs(): void
+  + printSongsAbovePlayCount(): void
+}
+
+MusicStreamingApp --o Song : contains
+@enduml
+
+![uml](https://github.com/user-attachments/assets/f783ad66-f81f-4b16-8eda-63653de63157)
+
