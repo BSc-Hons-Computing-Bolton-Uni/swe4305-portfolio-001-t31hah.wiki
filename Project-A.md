@@ -297,77 +297,11 @@ MusicStreamingApp --o Song : contains
 ![PROJECTA](https://github.com/user-attachments/assets/893ba805-7fa7-4ade-88b2-793557a7791b)
 
 ## USE CASE DESCRIPTION
-Add A New Song
+<img width="728" alt="Screenshot 2025-04-28 at 10 58 55" src="https://github.com/user-attachments/assets/7863d7f9-be78-4631-8fa7-250cf1cccc74" />
 
-{| class="wikitable"
-|+ Add a New Song Use Case
-|-
-! Use-Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
-|-
-| Add a new song 
-| User 
-| The user adds a new song to the music library by providing title, artist, and play count.
-| The system must be running.
-| 
-•⁠  ⁠User selects “Add a new song”.
-•⁠  ⁠System asks for song details.
-•⁠  ⁠User inputs title, artist, and play count.
-•⁠  ⁠System stores the song and confirms addition.
-| The new song is added to the song list.
-|}
+<img width="701" alt="Screenshot 2025-04-28 at 10 59 21" src="https://github.com/user-attachments/assets/48f06d58-7c49-4a8f-8a85-ab7e425aa5e7" />
 
-Remove Song 
+<img width="693" alt="Screenshot 2025-04-28 at 10 59 30" src="https://github.com/user-attachments/assets/d4a27572-c8d5-4ce6-b5c4-6f375cf07f02" />
 
-{| class="wikitable"
-|+ Remove a Song Use Case
-|-
-! Use-Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
-|-
-| Remove a Song 
-| User 
-| The user removes a song from the playlist.
-| The song must exist in the playlist.
-| 
-•⁠  ⁠User selects “Remove a song”.
-•⁠  ⁠System asks for the song title.
-•⁠  ⁠User enters the title.
-•⁠  ⁠System removes the song if found, else shows an error message.
-| The song is removed from the playlist.
-|}
-
-View All Songs
-
-{| class="wikitable"
-|+ View All Songs Use Case
-|-
-! Use-Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
-|-
-| View all songs 
-| User 
-| The user views a list of all songs.
-| At least one song must exist in the playlist.
-| 
-•⁠  ⁠User selects “View all songs”.
-•⁠  ⁠System displays all songs with details.
-| The list of songs is displayed.
-|}
-
-View songs above play count
-
-{| class="wikitable"
-|+ View Songs Above Play Count Use Case
-|-
-! Use-Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
-|-
-| View songs above play count 
-| User 
-| The user views all songs with a play count above a specified number.
-| Songs must exist in the playlist.
-| 
-*  ⁠User selects “View songs above play count”.
-*  ⁠System asks for minimum play count.
-*  ⁠User enters a number.
-* ⁠System filters and displays matching songs.
-| Songs above the given play count are shown.
-|}
+<img width="696" alt="Screenshot 2025-04-28 at 10 59 37" src="https://github.com/user-attachments/assets/79ae311c-5730-4ccb-992d-1409f445895a" />
 
