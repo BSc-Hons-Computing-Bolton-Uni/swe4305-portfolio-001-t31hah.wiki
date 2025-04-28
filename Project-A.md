@@ -364,10 +364,10 @@ View songs above play count
 | The user views all songs with a play count above a specified number.
 | Songs must exist in the playlist.
 | 
-•⁠  ⁠User selects “View songs above play count”.
-•⁠  ⁠System asks for minimum play count.
-•⁠  ⁠User enters a number.
-•⁠  ⁠System filters and displays matching songs.
+*  ⁠User selects “View songs above play count”.
+*  ⁠System asks for minimum play count.
+*  ⁠User enters a number.
+* ⁠System filters and displays matching songs.
 | Songs above the given play count are shown.
 |}
 
