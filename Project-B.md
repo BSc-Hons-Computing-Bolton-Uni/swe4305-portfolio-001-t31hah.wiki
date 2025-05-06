@@ -319,3 +319,72 @@ class Solution {
         return null;
     }
 }
+
+
+
+
+
+PLANT UML CODE 
+@startuml
+package ProjectB {
+    enum Grade {
+        A
+        B
+        C
+        D
+        F
+    }
+
+    class Mark {
+        -markValue: int
+        +Mark(markValue: int)
+        +getMarkValue(): int
+        +calculateGrade(): Grade
+    }
+
+    class Student {
+        -studentId: int
+        -name: String
+        -marks: List<Mark>
+        +Student(studentId: int, name: String)
+        +getStudentId(): int
+        +getName(): String
+        +addMark(mark: Mark): void
+        +getMarks(): List<Mark>
+        +getGradeForModule(index: int): Grade
+    }
+
+    class Module {
+        -moduleCode: int
+        -moduleName: String
+        -students: List<Student>
+        +Module(moduleCode: int, moduleName: String)
+        +getModuleCode(): int
+        +getModuleName(): String
+        +addStudent(student: Student): void
+        +getStudents(): List<Student>
+        +calculateStats(): void
+    }
+
+    class Solution {
+        -scanner: Scanner
+        -modules: List<Module>
+        +main(args: String[]): void
+        -showMenu(): void
+        -addStudentToModule(): void
+        -updateMarks(): void
+        -displayGrades(): void
+        -calculateModuleStats(): void
+        -getIntInput(prompt: String): int
+        -findModuleByCode(moduleCode: int): Module
+        -findStudentById(module: Module, studentId: int): Student
+    }
+
+    Student --o Mark : contains
+    Module --o Student : contains
+    Solution --o Module : contains
+}
+@enduml
+
+![Image](https://github.com/user-attachments/assets/edb412b1-9508-4d8d-b158-1e4e1243553d)
+
