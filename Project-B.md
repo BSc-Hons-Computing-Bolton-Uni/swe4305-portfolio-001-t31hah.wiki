@@ -10,16 +10,14 @@ Consider data validation and error handling to
 ensure data integrity.
 The console-based user interface will allow users
 to:
-● Add, edit and delete students and modules;
-● Input and update student marks for each
-module;
-● Calculate and display student grades based
-on predefined grading criteria;
-● Calculate the mean mark, minimum mark
-and maximum mark for each module
-● Display a grade profile (the percentage of
-students obtaining each grade) per module
+- Add, edit and delete students and modules;
+- Input and update student marks for each module;
+- Calculate and display student grades based on predefined grading criteria;
+- Calculate the mean mark, minimum mark and maximum mark for each module
+- Display a grade profile (the percentage of students obtaining each grade) per module
+
 Thoroughly test the application to ensure it functions correctly and handles edge cases. Debug any issues
 identified during testing.
+
 Adhere to coding standards and best practices. Write clean, well-commented and readable code. Utilise
 appropriate exception handling mechanisms.
