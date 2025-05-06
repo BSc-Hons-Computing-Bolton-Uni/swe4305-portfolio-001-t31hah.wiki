@@ -388,3 +388,6 @@ package ProjectB {
 
 ![Image](https://github.com/user-attachments/assets/edb412b1-9508-4d8d-b158-1e4e1243553d)
 
+# USE CASE DIAGRAM
+
+![PROJECTB](https://github.com/user-attachments/assets/5f176aa8-39be-42f1-90a6-17fe68adfd18)
