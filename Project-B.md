@@ -391,3 +391,6 @@ package ProjectB {
 # USE CASE DIAGRAM
 
 ![PROJECTB](https://github.com/user-attachments/assets/5f176aa8-39be-42f1-90a6-17fe68adfd18)
+
+# USE CASE DESCRIPTION
+
