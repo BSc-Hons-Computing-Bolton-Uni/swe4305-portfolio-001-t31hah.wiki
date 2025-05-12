@@ -394,3 +394,22 @@ package ProjectB {
 
 # USE CASE DESCRIPTION
 
+<img width="698" alt="Screenshot 2025-05-12 at 09 16 19" src="https://github.com/user-attachments/assets/cd596108-9eaf-4914-aa8a-459c05071c5d" />
+
+<img width="692" alt="Screenshot 2025-05-12 at 09 16 37" src="https://github.com/user-attachments/assets/7b86d425-9fe7-4a1d-9c01-006a211ab099" />
+
+<img width="690" alt="Screenshot 2025-05-12 at 09 16 43" src="https://github.com/user-attachments/assets/a8607124-fd2e-4ed0-959c-16ef981da230" />
+
+<img width="683" alt="Screenshot 2025-05-12 at 09 16 50" src="https://github.com/user-attachments/assets/5ce418f6-558a-4398-b130-bfda7f60ed22" />
+
+<img width="689" alt="Screenshot 2025-05-12 at 09 16 56" src="https://github.com/user-attachments/assets/5da19b57-ec9b-4e35-bd57-b1e5733dc457" />
+
+<img width="689" alt="Screenshot 2025-05-12 at 09 17 06" src="https://github.com/user-attachments/assets/ec0b23e2-d4c7-4c70-a7a3-b9bdb376cc8b" />
+
+<img width="686" alt="Screenshot 2025-05-12 at 09 17 13" src="https://github.com/user-attachments/assets/8eefd5e3-7e2a-428f-b225-48b36ec6e656" />
+
+<img width="691" alt="Screenshot 2025-05-12 at 09 17 20" src="https://github.com/user-attachments/assets/989b1dac-a64e-4f95-9d6b-5079351fec45" />
+
+<img width="690" alt="Screenshot 2025-05-12 at 09 17 25" src="https://github.com/user-attachments/assets/14c5fc61-ae5d-42c2-a939-f7a66bdb209f" />
+
+<img width="691" alt="Screenshot 2025-05-12 at 09 17 32" src="https://github.com/user-attachments/assets/c852a104-ccc8-4ad9-81b3-f52b4a4f1c0c" />
