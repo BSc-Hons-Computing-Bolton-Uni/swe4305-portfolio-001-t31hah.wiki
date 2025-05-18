@@ -47,4 +47,14 @@ Code Efficiency - Facilitates the creation of general purpose code applicable to
 A blueprint labeled "Shape" that mandates a function to determine its area. Various concrete classes such as "Circle," "Rectangle," and "Triangle" can adopt this blueprint each furnishing its own distinct method for calculating the area. As a result a function designed to compute the total area of a group of shapes can interact with any object adhering to the "Shape" blueprint via the shared "getArea()" method without requiring knowledge of their particular classifications.
 
 ## Advantages of ObjectOriented Programming
+Modularity: Objects are self isolated units combining data and actions, improving program organisation and management. Their independence reduces interdependencies simplifying development, debugging and modifications.
 
+Reusability - The principles of inheritance and polymorphism actively foster the reuse of code. Defined classes can be utilised across multiple segments of a single program or even in entirely separate software projects. This capability substantially decreases the time needed for development and lowers the overall amount of work involved.
+
+Maintainability: - OOP programs often exhibit better organisation and clarity which simplifies maintenance and debugging. The modular design and distinct separation of responsibilities make it easier to pinpoint and resolve errors.
+
+Extensibility - OOP facilitates the easy addition of new functionalities to a system without altering existing code. The Open/Closed Principle promotes designing classes that can be extended to incorporate new behaviours without requiring changes to their original structure.
+
+Scalability - OOP systems offer easier scaling through the addition of new objects and classes. The modular design simplifies the distribution of development tasks and the integration of new components.
+
+Abstraction of Complexity - OOP enables developers to manage intricate systems by dividing them into smaller more understandable objects. This simplifies the design process and facilitates clearer reasoning about the system's behaviour.
