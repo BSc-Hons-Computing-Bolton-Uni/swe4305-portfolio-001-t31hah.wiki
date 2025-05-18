@@ -1,9 +1,10 @@
+# Object-Oriented Programming
 Object Oriented Programming involves leveraging principles such as encapsulation, access control, and information hiding to protect data and control access to objects and their behaviour. Object Oriented Programming is a program that is centralised around the concept of objects. OOP is widely used throughout the various programming languages such as Java, C++ and Python. OOP is secularised via the 4 principles Modularity, Encapsulation, Abstraction and Inheritance. Object oriented programming, also known as (OOP), is a programming language used by almost every developer throughout their lifetimes and careers. Object oriented programming is the most famous programming paradigm it is used by software development and is taught in schools too so you can start off at a young age. 
 
 A collection of principles and ideas that may be put into practice in different programming languages, OOP is not a single language. Object-oriented languages include Java, C++, C#, Python, and Smalltalk.
 
 
-Encapsulation 
+### Encapsulation 
 Data and the procedures that manipulate it are wrapped into a single unit  using encapsulation which also limits access to the object's internal state. An object is wrapped in an encapsulating layer that hides its inner workings and reveals just a public interface for interacting with it. This prevents external code from directly modifying the object's data protecting data integrity and avoiding unforeseen negative consequences. The risk of mistakes is reduced by encapsulation by regulating data access and it is simpler to change an object's internal implementation without impacting other program components.These principles are central to Object Oriented Programming  and are not as prevalent in procedural or functional programming. Encapsulation ensures data integrity, while abstraction simplifies complex systems. The use of encapsulation in the code refers to the grouping of the attributes in a single class 
 
 Advantages: 
@@ -12,3 +13,38 @@ Modularity: Objects become self-sufficient and autonomous.
 Maintainability: External code that makes use of an object is not impacted by changes to the object's internal implementation. 
 
 An example is a bank account object. The balance is a personal characteristic, and access to it is regulated via methods like deposit() and withdraw(). Outside code cannot directly change the balance instead it must utilise the specified method  which may enforce restrictions such as preventing negative balances.
+
+### Abstraction
+Abstraction is the method of making complex work easier to understand by creating classes that focus on what really matters while leaving out the wasteful parts such as useless pieces of code that have no advantage for the rest.
+
+Abstraction emphasises the functions of an object instead of the methods it uses. It includes picking out the essential characteristics and behaviours of an object and presenting them in a class whilst keeping the complicated inner workings hidden from outer view. This approach helps developers manage complex systems by creating streamlined versions of real world things that are much easier to work with.
+
+Advantages:
+Handling Complexity - Makes complicated systems easier to understand by highlighting the key points. 
+Separation - Establishes a clear distinction between how things look and how they work. 
+Adaptability - Permits various ways to achieve the same basic idea.
+
+Operating a vehicle offers a level of abstraction. The driver engages with the car via controls such as the steering wheel, accelerator, and gear selector, without requiring comprehension of the complex internal operations of the engine, transmission, and braking mechanisms. The user interface (steering wheel, pedals, etc.) is distinct from the underlying implementation (engine, transmission, etc.).
+
+### Inheritance
+Inheritance represents a structural relationship in object-oriented programming wherein a newly defined class, termed a subclass or derived class, acquires the properties (attributes) and functionalities (methods) inherent to a pre-existing class, known as the superclass or base class. This mechanism facilitates code reusability and the establishment of hierarchical relationships between classes.
+
+Through inheritance classes can be organised in a hierarchical structure. A subclass automatically gains the characteristics and actions of its superclass with the capability to add new ones or change the existing ones. This approach encourages the reuse of code as shared features can be defined once in a superclass and then automatically included in various subclasses. Inheritance implies a relationship of type "is-a" (for example, a "Car" falls under the category of "Vehicle").
+
+Imagine a classification system for living creatures. A broad "Animal" category could have general properties like "name" and actions like "consume food()." More specific categories, such as "Dog" and "Cat," can automatically possess these general properties and actions, while also having their own unique ones (for instance, "bark()" for "Dog"). This prevents the need to repeatedly define the basic "name" and "consume food()" functions for every type of animal.
+
+### Polymorphism
+Polymorphism refers to the capacity of an object to exhibit multiple identities. This characteristic enables objects belonging to diverse classes to be treated as instances of a shared type, typically a superclass or an interface. This facilitates a unified approach to interacting with objects that share a common ancestry or contract.
+
+Polymorphism enhances a system's flexibility and potential for growth. It allows a singular access point to operate with a range of object types. This is often accomplished via method overriding a process where a subclass provides its own implementation for a method declared in its superclass and through the implementation of interfaces which establish a standard set of actions.
+
+Advantages:
+
+Adaptability - Permits code to interact with diverse object categories.
+Scalability - Simplifies the integration of new classes without altering existing code structures.
+Code Efficiency - Facilitates the creation of general purpose code applicable to numerous object types.
+
+A blueprint labeled "Shape" that mandates a function to determine its area. Various concrete classes such as "Circle," "Rectangle," and "Triangle" can adopt this blueprint each furnishing its own distinct method for calculating the area. As a result a function designed to compute the total area of a group of shapes can interact with any object adhering to the "Shape" blueprint via the shared "getArea()" method without requiring knowledge of their particular classifications.
+
+## Advantages of ObjectOriented Programming
+
