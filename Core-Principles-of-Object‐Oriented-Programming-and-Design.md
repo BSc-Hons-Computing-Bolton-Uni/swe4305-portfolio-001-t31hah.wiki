@@ -58,3 +58,23 @@ Extensibility - OOP facilitates the easy addition of new functionalities to a sy
 Scalability - OOP systems offer easier scaling through the addition of new objects and classes. The modular design simplifies the distribution of development tasks and the integration of new components.
 
 Abstraction of Complexity - OOP enables developers to manage intricate systems by dividing them into smaller more understandable objects. This simplifies the design process and facilitates clearer reasoning about the system's behaviour.
+
+### Object-Oriented Design (OOD)
+ObjectOriented Programming provides the basic tools, but Object Oriented Design (OOD) is about thoughtfully using those tools to build software systems. OOD stresses creating designs that are well organised can be used in multiple places and are easy to keep in good working order. This involves figuring out what the key parts (objects) of a system are what each part is responsible for doing, and how those parts relate to each other.
+
+The SOLID principles represent a collection of five essential design guidelines aimed at fostering the development of resilient and easily maintainable object-oriented software.
+
+Single Responsibility Principle (SRP): A class should be focused on a single, specific task or reason for potential alteration. This means a class should ideally handle only one job. When a class takes on multiple responsibilities, it tends to become more intricate and challenging to maintain effectively.
+
+Open/Closed Principle (OCP): Software components (such as classes, modules, and functions) should be designed to allow for the addition of new behavior without requiring modifications to the existing code. In essence, you should be able to extend functionality without altering the original code. Abstraction and polymorphism are frequently employed to achieve this principle.
+
+Liskov Substitution Principle (LSP): Subordinate types should be interchangeable with their parent types without causing issues. This implies that within a class hierarchy, you should be able to use an instance of a subclass in any context where an instance of its superclass is expected, without the program malfunctioning.
+
+Interface Segregation Principle (ISP): A client should not be compelled to rely on methods it doesn't need. This suggests that extensive interfaces should be broken down into smaller, more focused interfaces. This ensures that clients only need to implement the methods that are directly relevant to their specific requirements.
+
+Dependency Inversion Principle (DIP):
+
+Upper level components should not rely on lower level components. Instead, both should depend on abstractions.
+Abstractions should not be contingent on specifics. Specifics should be contingent on abstractions.
+
+Essentially, this principle advocates for dependencies to be established on abstract entities (like abstract classes or interfaces) rather than concrete implementations.
